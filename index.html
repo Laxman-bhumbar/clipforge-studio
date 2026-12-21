@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClipForge Studio</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="shell">
+<header><div class="logo">✂</div><div><h1>ClipForge <span>STUDIO</span></h1><p>Long video → vertical clips</p></div><div class="local">● LOCAL PROCESSING</div></header>
+<section class="hero"><div class="eyebrow">YOUR VIDEO WORKSPACE</div><h2>Make every moment<br><em>ready to share.</em></h2><p>Split your video, preview every result, and download clips individually or together.</p></section>
+<section class="panel"><form id="form">
+<label class="upload" for="video"><div class="upicon">＋</div><strong id="file-title">Drop your video here or browse</strong><span id="file-sub">MP4 · MOV · MKV · AVI · WEBM · M4V</span><input id="video" name="video" type="file" accept="video/*" required></label>
+<div class="settings"><div><label>PROCESSING MODE</label><select name="mode"><option value="both">Both — full split + highlights</option><option value="split">Full video split only</option><option value="highlights">Visual highlights only</option></select></div><div><label>HIGHLIGHT COUNT</label><select name="highlight_count"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select></div></div>
+<div class="rule"><div><span>OUTPUT FORMAT</span><b>9:16 Portrait · 1080 × 1920</b><small>Full original frame centered, blurred video background fills the canvas.</small></div><div><span>CLIP LENGTH</span><b>80 seconds · Smart remainder</b><small>Remainder ≤ 40s joins the last full clip; above 40s becomes a final clip.</small></div></div>
+<button id="submit" type="submit">Create clips <span>→</span></button></form>
+<div id="status" class="status hidden"></div><section id="results" class="results hidden"></section></section>
+<footer>Private local processing · Powered by FFmpeg · Review clips before sharing</footer></main><script src="/static/app.js"></script></body></html>
